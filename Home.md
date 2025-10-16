@@ -1,18 +1,9 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Here's a chart of <strong>Top 10 Christian Rituals and Symbols</strong> along with their <strong>Associated Biblical Basis</strong>. This includes both practices (rituals) and physical/spiritual symbols that carry deep theological meaning in Christianity:</p>
-<hr>
-<h3>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h3>
-
 ---
-
-<h3><u>Baptism</u></h3>
+<h1>Baptism</h1>
 **Romans 6:3–4 (KJV)** reads:
 
 > **3** *Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death?*
 > **4** *Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.*
-
-### Meaning & Context:
 
 In this passage, the Apostle Paul is explaining the symbolic and spiritual significance of **baptism**:
 
@@ -24,6 +15,7 @@ This aligns with Paul's larger message in Romans 6 about believers not continuin
 Would you like a breakdown of the Greek terms, comparison with other translations, or a deeper theological reflection on baptism?
 
 ---
+<h3>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h3>
 
 ✅ | Ritual / Symbol | Description | Biblical Basis
 -- | -- | -- | --
@@ -38,20 +30,9 @@ Would you like a breakdown of the Greek terms, comparison with other translation
 9 | Washing of Feet | Symbol of humility and service, modeled by Jesus | John 13:4–17
 10 | The Dove (Holy Spirit) | Symbol of the Holy Spirit, peace, and divine approval | Matthew 3:16, Luke 3:22, Genesis 8:8–12
 
-
-<hr>
+---
 <h3>Notes:</h3>
-<ul>
-<li>
-<p>These are drawn from <strong>New Testament</strong> and some <strong>Old Testament</strong> references where appropriate.</p>
-</li>
-<li>
-<p>Some items (like <strong>the Cross</strong> or <strong>Ichthys</strong>) are <strong>symbols</strong>, while others are <strong>rituals or sacraments</strong>.</p>
-</li>
-<li>
-<p>Practices may vary slightly across Christian denominations, but all are rooted in Scripture.</p>
-</li>
-</ul>
-<p>Would you like this as a downloadable table (e.g., PDF or Excel)?</p></body></html><!--EndFragment-->
-</body>
-</html>
+
+* These are drawn from <strong>New Testament</strong> and some <strong>Old Testament</strong> references where appropriate.<br/>
+* Some items (like <strong>the Cross</strong> or <strong>Ichthys</strong>) are <strong>symbols</strong>, while others are <strong>rituals or sacraments</strong>.<br/>
+* Practices may vary slightly across Christian denominations, but all are rooted in Scripture.<br/>
