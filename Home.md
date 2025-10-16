@@ -4,7 +4,7 @@
 <hr>
 <h3>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h3>
 
-# | Ritual / Symbol | Description | Biblical Basis
+✅ | Ritual / Symbol | Description | Biblical Basis
 -- | -- | -- | --
 1 | Baptism | Initiation into Christian faith; symbolizes cleansing and new life | Matthew 28:19, Romans 6:3–4, Acts 2:38
 2 | Holy Communion (Eucharist) | Commemoration of Jesus’ Last Supper; symbolizes Christ’s body and blood | Luke 22:19–20, 1 Corinthians 11:23–26
