@@ -1,12 +1,15 @@
 The percentage of U.S. adults who believe in God (or a higher power/spiritual force)
 
 * 88% believes in God or a higher power. 
+
 * * <u>54% believes in “God as described in the Bible”</u> **(Missionary族)**
 * * 34% believes in some other higher power or spiritual force.
+
 * 12% is non-religious.
 
 ---
 <h1>Mary</h1>
+
 In Christianity, **Mary** is the mother of Jesus Christ and is honored for her obedience, faith, and role in God's plan of salvation. She is especially revered in Catholic and Orthodox traditions as the **Mother of God** (Theotokos) and a model of holiness. Mary's virgin birth and her willingness to bear Jesus highlight her unique place in Christian belief and devotion.
 
 ---
