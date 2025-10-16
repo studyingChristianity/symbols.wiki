@@ -6,6 +6,10 @@ The percentage of U.S. adults who believe in God (or a higher power/spiritual fo
 * 12% is non-religious.
 
 ---
+<h1>Mary</h1>
+In Christianity, **Mary** is the mother of Jesus Christ and is honored for her obedience, faith, and role in God's plan of salvation. She is especially revered in Catholic and Orthodox traditions as the **Mother of God** (Theotokos) and a model of holiness. Mary's virgin birth and her willingness to bear Jesus highlight her unique place in Christian belief and devotion.
+
+---
 <h1>Baptism</h1>
 Romans 6:3–4 (KJV)** reads:
 
