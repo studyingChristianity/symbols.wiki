@@ -1,3 +1,10 @@
+The percentage of U.S. adults who believe in God (or a higher power/spiritual force)
+
+* 88% believes in God or a higher power. 
+* * <u>54% believes in “God as described in the Bible”</u> **(Missionary族)**
+* * 34% believes in some other higher power or spiritual force.
+* 12% is non-religious.
+
 ---
 <h1>Baptism</h1>
 Romans 6:3–4 (KJV)** reads:
