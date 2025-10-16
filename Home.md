@@ -1,19 +1,36 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here's a simple chart summarizing key symbols in Christianity and their meanings:</p>
+<!--StartFragment--><html><head></head><body><p>Here's a chart of <strong>Top 10 Christian Rituals and Symbols</strong> along with their <strong>Associated Biblical Basis</strong>. This includes both practices (rituals) and physical/spiritual symbols that carry deep theological meaning in Christianity:</p>
+<hr>
+<h3>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h3>
 
-Symbol | Meaning
--- | --
-Cross | Represents the crucifixion of Jesus and his sacrifice for humanity’s sins.
-Ichthys (Fish) | Early Christian symbol meaning "Jesus Christ, Son of God, Savior."
-Dove | Symbolizes the Holy Spirit and peace.
-Alpha and Omega | Represents God as the beginning and the end (Revelation 22:13).
-Chi-Rho (☧) | An early Christogram symbolizing Jesus Christ.
-Crown of Thorns | Represents the suffering and sacrifice of Jesus.
-Lamb | Symbolizes Jesus as the "Lamb of God" who takes away the sins of the world.
-Bread and Wine | Represent the body and blood of Christ in the Eucharist/Communion.
+# | Ritual / Symbol | Description | Biblical Basis
+-- | -- | -- | --
+1 | Baptism | Initiation into Christian faith; symbolizes cleansing and new life | Matthew 28:19, Romans 6:3–4, Acts 2:38
+2 | Holy Communion (Eucharist) | Commemoration of Jesus’ Last Supper; symbolizes Christ’s body and blood | Luke 22:19–20, 1 Corinthians 11:23–26
+3 | The Cross | Symbol of Jesus’ sacrifice and victory over sin and death | Matthew 16:24, 1 Corinthians 1:18, Galatians 6:14
+4 | Prayer | Communication with God; central to personal and communal worship | Matthew 6:5–13, Philippians 4:6, 1 Thessalonians 5:17
+5 | Anointing with Oil | Symbol of healing, consecration, and the Holy Spirit | James 5:14, 1 Samuel 10:1, Mark 6:13
+6 | Laying on of Hands | Ritual act for blessing, healing, or imparting the Holy Spirit | Acts 8:17, 1 Timothy 4:14, Hebrews 6:2
+7 | Water (Symbol) | Represents purification, rebirth, and the Holy Spirit | John 3:5, Ezekiel 36:25–27, Titus 3:5
+8 | The Fish (Ichthys) | Early Christian symbol representing Jesus Christ | Matthew 4:19, John 21:6–11; acronym: Iēsous Christos Theou Huios Sōtēr (Jesus Christ, God's Son, Savior)
+9 | Washing of Feet | Symbol of humility and service, modeled by Jesus | John 13:4–17
+10 | The Dove (Holy Spirit) | Symbol of the Holy Spirit, peace, and divine approval | Matthew 3:16, Luke 3:22, Genesis 8:8–12
 
 
-<p>Let me know if you'd like an image-based version or a more detailed explanation.</p></body></html><!--EndFragment-->
+<hr>
+<h3>Notes:</h3>
+<ul>
+<li>
+<p>These are drawn from <strong>New Testament</strong> and some <strong>Old Testament</strong> references where appropriate.</p>
+</li>
+<li>
+<p>Some items (like <strong>the Cross</strong> or <strong>Ichthys</strong>) are <strong>symbols</strong>, while others are <strong>rituals or sacraments</strong>.</p>
+</li>
+<li>
+<p>Practices may vary slightly across Christian denominations, but all are rooted in Scripture.</p>
+</li>
+</ul>
+<p>Would you like this as a downloadable table (e.g., PDF or Excel)?</p></body></html><!--EndFragment-->
 </body>
 </html>
