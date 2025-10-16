@@ -4,6 +4,27 @@
 <hr>
 <h3>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h3>
 
+---
+
+<h3><u>Baptism</u></h3>
+**Romans 6:3–4 (KJV)** reads:
+
+> **3** *Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death?*
+> **4** *Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.*
+
+### Meaning & Context:
+
+In this passage, the Apostle Paul is explaining the symbolic and spiritual significance of **baptism**:
+
+* **Verse 3** emphasizes that baptism unites believers with **Jesus’ death** — symbolizing a dying to sin.
+* **Verse 4** continues the imagery: baptism is like being **buried** with Christ and then **raised** with Him, pointing to a new life — a transformed life freed from the power of sin.
+
+This aligns with Paul's larger message in Romans 6 about believers not continuing in sin, since they’ve died to it and now live a new life in Christ.
+
+Would you like a breakdown of the Greek terms, comparison with other translations, or a deeper theological reflection on baptism?
+
+---
+
 ✅ | Ritual / Symbol | Description | Biblical Basis
 -- | -- | -- | --
 1 | Baptism | Initiation into Christian faith; symbolizes cleansing and new life | Matthew 28:19, Romans 6:3–4, Acts 2:38
