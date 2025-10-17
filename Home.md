@@ -199,7 +199,7 @@ This aligns with Paul's larger message in Romans 6 about believers not continuin
 Would you like a breakdown of the Greek terms, comparison with other translations, or a deeper theological reflection on baptism?
 
 ---
-<h3>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h3>
+<h1>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h1>
 
 ✅ | Ritual / Symbol | Description | Biblical Basis
 -- | -- | -- | --
@@ -214,7 +214,6 @@ Would you like a breakdown of the Greek terms, comparison with other translation
 9 | Washing of Feet | Symbol of humility and service, modeled by Jesus | John 13:4–17
 10 | The Dove (Holy Spirit) | Symbol of the Holy Spirit, peace, and divine approval | Matthew 3:16, Luke 3:22, Genesis 8:8–12
 
----
 <h3>Notes:</h3>
 
 * These are drawn from <strong>New Testament</strong> and some <strong>Old Testament</strong> references where appropriate.<br/>
