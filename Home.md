@@ -13,22 +13,6 @@ The percentage of U.S. adults who believe in God (or a higher power/spiritual fo
 In Christianity, **Mary** is the mother of Jesus Christ and is honored for her obedience, faith, and role in God's plan of salvation. She is especially revered in Catholic and Orthodox traditions as the **Mother of God** (Theotokos) and a model of holiness. Mary's virgin birth and her willingness to bear Jesus highlight her unique place in Christian belief and devotion.
 
 ---
-<h1>Baptism</h1>
-Romans 6:3–4 (KJV)** reads:
-
-> **3** *Know ye not, that so many of us as were baptized into Jesus Christ were baptized into his death?*
-> **4** *Therefore we are buried with him by baptism into death: that like as Christ was raised up from the dead by the glory of the Father, even so we also should walk in newness of life.*
-
-In this passage, the Apostle Paul is explaining the symbolic and spiritual significance of **baptism**:
-
-* **Verse 3** emphasizes that baptism unites believers with **Jesus’ death** — symbolizing a dying to sin.
-* **Verse 4** continues the imagery: baptism is like being **buried** with Christ and then **raised** with Him, pointing to a new life — a transformed life freed from the power of sin.
-
-This aligns with Paul's larger message in Romans 6 about believers not continuing in sin, since they’ve died to it and now live a new life in Christ.
-
-Would you like a breakdown of the Greek terms, comparison with other translations, or a deeper theological reflection on baptism?
-
----
 <h1>📊 Top 10 Christian Rituals and Symbols with Biblical Basis</h1>
 
 ✅ | Ritual / Symbol | Description | Biblical Basis
